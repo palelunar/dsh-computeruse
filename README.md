@@ -1,6 +1,6 @@
 # dsh-computer-use-win
 
-原作者为 [Yu-tao-Li](https://github.com/Yu-tao-Li)，原项目为 [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win)。本仓库收录基于 0.5.3 的本机安装版本，保留按当前模型名显示接管提示的改动。原项目归属与 MIT 许可见 [THIRD_PARTY.md](THIRD_PARTY.md) 和 [LICENSE](LICENSE)。
+原作者为 [Yu-tao-Li](https://github.com/Yu-tao-Li)，原项目为 [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win)。本仓库收录基于 0.5.3 的本机安装版本，加入了按模型名显示的接管提示。会话有模型名时，屏幕提示会显示「模型名正在控制电脑」；模型名不可用时，使用设置中的提示文字。原项目归属与 MIT 许可见 [THIRD_PARTY.md](THIRD_PARTY.md) 和 [LICENSE](LICENSE)。
 
 **让 DSH 看懂并操作你的 Windows 桌面。**
 

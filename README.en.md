@@ -1,6 +1,6 @@
 # dsh-computer-use-win
 
-This snapshot is based on [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) 0.5.3 by [Yu-tao-Li](https://github.com/Yu-tao-Li). It includes the local change that names the active model in the takeover indicator. See [THIRD_PARTY.md](THIRD_PARTY.md) and [LICENSE](LICENSE).
+This snapshot is based on [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) 0.5.3 by [Yu-tao-Li](https://github.com/Yu-tao-Li). The takeover banner names the active model when the session supplies it and uses the configured banner text when the model name is unavailable. See [THIRD_PARTY.md](THIRD_PARTY.md) and [LICENSE](LICENSE).
 
 **Let DSH read and operate your Windows desktop.**
 
